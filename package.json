@@ -1,0 +1,14 @@
+{
+  "name": "testpilot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "diagnose": "node scripts/diagnose.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "pngjs": "7.0.0"
+  }
+}
